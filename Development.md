@@ -5,7 +5,9 @@ This page will give you a short overview about the project and how it is built.
 		
 # Overview
 
-Log4js is currently <em>one</em> JavaScript file and can be modified by any editor. All the environment arount this file is not nessessarily required	to continue development, but will support us in having some stable processes in 
+Log4js is currently <em>one</em> JavaScript file (in release). In the sources it is splitted into several files wich can be modified by any editor. 
+
+All the environment around will support us in having stable processes in 
 * verify sources using jsLint
 * run unit tests to have stable versions using JSUnit
 * regenerate API documetnations from sources using JSDoc
@@ -41,7 +43,7 @@ To use Ant it is first required to have installed Java<sup>TM</sup> first. After
 | site | Generates the web site using Apache Forrest. |
 | download-dependencies | tries to download all required libraries, like JSDoc, JSLint and extract them to the <code>/tools</code>directory. |
 
-# Coding Guide
+# Coding Guidelines
 
 There are only some coding guidelines:
 
