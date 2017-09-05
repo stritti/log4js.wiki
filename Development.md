@@ -53,6 +53,10 @@ There are only some coding guidelines:
 * jsLint should not raise errors
 * in future all should be unit tested
 
+# Continuous Integration
+
+Tracis CI is used to build all published changes: https://travis-ci.org/stritti/log4js 
+
 # How can I contribute?
 
 Every contribution is welcome! There are several ways. Create for example an pull request or provide bugfix to the project.
