@@ -59,4 +59,4 @@ Tracis CI is used to build all published changes: https://travis-ci.org/stritti/
 
 # How can I contribute?
 
-Every contribution is welcome! There are several ways. Create for example an pull request or provide bugfix to the project.
+Every contribution is welcome! There are several ways. For example create a [pull request](https://github.com/stritti/log4js/pulls)or provide updates for the project.
