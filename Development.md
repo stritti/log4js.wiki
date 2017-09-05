@@ -16,11 +16,11 @@ Log4js is currently <em>one</em> JavaScript file and can be modified by any edit
 
 ## Core Javascript log4js library
 
-''''
-cd log4js
-npm install
-grunt build
-''''
+
+`cd log4js`
+`npm install`
+`grunt build`
+
 
 Coming from Java development, the <a href="http://ant.apache.org">Apache Ant</a> is used building the project. Ant supports several targets which can be invoked.
 
