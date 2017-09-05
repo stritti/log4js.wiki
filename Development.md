@@ -23,6 +23,7 @@ cd log4js
 npm install
 grunt build
 ````
+Include then include the `target/log4js.min.js` file in your project.
 
 ## Java addons
 Coming from Java development, the <a href="http://ant.apache.org">Apache Ant</a> is used building the project. Ant supports several targets which can be invoked.
