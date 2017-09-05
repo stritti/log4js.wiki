@@ -1,7 +1,4 @@
 This page will give you a short overview about the project and how it is built.
-
-**This content is currently outdated**
-
 		
 # Overview
 
@@ -28,6 +25,9 @@ grunt build
 Include then include the `target/log4js.min.js` file in your project.
 
 ## Java addons
+
+**This section may be outdated**
+
 Coming from Java development, the <a href="http://ant.apache.org">Apache Ant</a> is used building the project. Ant supports several targets which can be invoked.
 
 To use Ant it is first required to have installed Java<sup>TM</sup> first. After that, you can download Ant from the download section of the project pages. Please follow the given installation instructions there.
@@ -40,7 +40,6 @@ To use Ant it is first required to have installed Java<sup>TM</sup> first. After
 | dist | distributes and compiles to target directory ``/build``. |
 | doc |  Create the JSDoc files to the directory ``/build/doc/api``. |
 | release | Creates release archives. |
-| site | Generates the web site using Apache Forrest. |
 | download-dependencies | tries to download all required libraries, like JSDoc, JSLint and extract them to the <code>/tools</code>directory. |
 
 # Coding Guidelines
