@@ -5,11 +5,8 @@
 * jsTrace: [http://www.easy-designs.net/code/jsTrace/](http://www.easy-designs.net/code/jsTrace/)
 * Logger: [http://insin.woaf.net/code/javascript/logger.html](http://insin.woaf.net/code/javascript/logger.html)
 * Dan Allen's Scriptsandbox jsError and Logger.js: [http://mojavelinux.com/wiki/doku.php?id=scriptsandbox#jserror.js__jserror.php](http://mojavelinux.com/wiki/doku.php?id=scriptsandbox#jserror.js__jserror.php)
-   Dan Allen also wrote the first ideas of MetaTagLogging which are influenced MetatagAppender: 				[http://www.mojavelinux.com/blog/archives/2005/01/javascript_logging_via_meta/index.php](http://www.mojavelinux.com/blog/archives/2005/01/javascript_logging_via_meta/index.php).
-* Eric Spiegelberg's Log4Ajax: 
-							<a href="http://log4ajax.sourceforge.net/">http://log4ajax.sourceforge.net/</a> and associated article: 
-							<a href="http://today.java.net/pub/a/today/2005/12/13/log4ajax.html">http://today.java.net/pub/a/today/2005/12/13/log4ajax.html</a>.</li>
-* Andre's JSLog: <a href="http://www.earthcode.com/ajax/2005/12/jslog.html">http://www.earthcode.com/ajax/2005/12/jslog.html</a>.</li>
-* Tim Down's log4javascript: <a href="http://log4javascript.sourceforge.net">http://log4javascript.sourceforge.net</a> 
-							which is very simmilar to this project.</li>
-* <a href="http://code.google.com/p/blackbirdjs/">Blackbirdjs</a></li>
+  Dan Allen also wrote the first ideas of MetaTagLogging which are influenced MetatagAppender: 				[http://www.mojavelinux.com/blog/archives/2005/01/javascript_logging_via_meta/index.php](http://www.mojavelinux.com/blog/archives/2005/01/javascript_logging_via_meta/index.php).
+* Eric Spiegelberg's Log4Ajax: [href="http://log4ajax.sourceforge.net/](http://log4ajax.sourceforge.net/) and associated article: [href="http://today.java.net/pub/a/today/2005/12/13/log4ajax.html](http://today.java.net/pub/a/today/2005/12/13/log4ajax.html).
+* Andre's JSLog: [http://www.earthcode.com/ajax/2005/12/jslog.html](http://www.earthcode.com/ajax/2005/12/jslog.html).
+* Tim Down's log4javascript: [http://log4javascript.sourceforge.net](http://log4javascript.sourceforge.net) which is very simmilar to this project.</li>
+* Blackbirdjs: [http://code.google.com/p/blackbirdjs/](http://code.google.com/p/blackbirdjs/)
