@@ -1,3 +1,7 @@
+There are a lot other projects which are started logging in JavaScript:
+
+There is a very active fork of current log4js framework modified for node.js usage: https://github.com/nomiddlename/log4js-node
+
 * Fourspaces Log4js: [http://log4js.sourceforge.net/](http://log4js.sourceforge.net/)
 * node-lumberjack:  [https://github.com/dhruvbird/node-lumberjack](https://github.com/dhruvbird/node-lumberjack)
 * fvlogger: [http://www.alistapart.com/articles/jslogging](http://www.alistapart.com/articles/jslogging)
