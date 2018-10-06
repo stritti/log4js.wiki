@@ -7,7 +7,7 @@ For more details about the API, have a look at the users guide and the API docum
 
 ## Under which license is Log4js available?
 
-**Log4js **is licenced under the Apache License Version 2.0.
+**Log4js** is licenced under the Apache License Version 2.0.
 
 ## Why I have to set an Appender? What is an Appender?
 
