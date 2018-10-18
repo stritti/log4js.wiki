@@ -2,7 +2,7 @@ Log4js is a logging API for JavaScript. <br />
 
 # Howtos
 * Prevent double carriage return with FileLogger
-<pre><code>
+```
 var oLogger = new Log4js.getLogger('myDomain');
 oLogger.setLevel(Log4js.Level.ALL);
 var oLayout = new SimpleLayout();
@@ -10,7 +10,7 @@ oLayout.LINE_SEP = '';
 var oAppender = new FileAppender(oLogger, 'output.txt');
 oAppender.setLayout(oLayout);
 oLogger.addAppender(oAppender);
-</code></pre>
+```
 
 
 # Proposals
@@ -21,7 +21,6 @@ Any suggestions on following proposals are welcome.
  * Where should it be located? 
  * How will it be parsed?
 * An XML file can also be used to configure logging, getting it via AJAX and parsing it, like [DOMConfigurator](http://logging.apache.org/log4j/docs/api/org/apache/log4j/xml/DOMConfigurator.html) in log4j.
-* [...]
 
 # Security
 
@@ -44,9 +43,10 @@ Especially if you are using the AjaxAppender this is an important reason to chec
 But you have to check the data when it is received before you do something further with it. Because a prospective attacker could injected some malicous data into the post request. Like described above the attacker can manipulates the variable content directly in the JavaScript code in the client application or he can send manipulated XMLHttpReqeuest-objects to your serverside application. Also its possible to penetrade the serverside application directly via manipulated GET- or POST-requests. So it may be possible to do some SQL or remote code injections to your server application.
 
 What can you do to avoid this attack vector?
-1. Never using in your serverside programming language the GET-variables. In PHP for example you can use a superglobal variable called $_REQUEST. It gives you all variables sent via GET, POST or by cookies. Log4JS only uses the POST-method. If you are checking in which way the data is received and only accepted it send by the POST-method you can avoid simple urlencoded attacks.
+
+1.  Never using in your serverside programming language the GET-variables. In PHP for example you can use a superglobal variable called $_REQUEST. It gives you all variables sent via GET, POST or by cookies. Log4JS only uses the POST-method. If you are checking in which way the data is received and only accepted it send by the POST-method you can avoid simple urlencoded attacks.
 2.  Using whitelists to check the data! You can not knwo what a prospective attacker will send to penetrate your server. But you know, if aour application is well designed, what your application will send, unless its not compromised. So define a handfull messages you need to track the applications behaviour. On your serverside you can check if the log messages contains the data you specified. If not you should discard the data. For example: You defined only some errornumbers like „0“ for everthings allright, „1“ for an error and so on. And you are only sending this numbers to your server. So you can check on the serverside if the data contains something else than your defined errror codes.
-3. Never try to clean the data. Its allways a weak implementation to clean the data to get rid of the malicous parts becaus their exists much ways to hide malicous code. Its very difficult to write filters an regular expressions to find all of them. And you have to keep your blacklist allways uptodate, if there is a new way to masquerade malicous code. On the other hand a white list you only have to update if you are going to change your defined messages or your are changing some parts of your application.
+3.  Never try to clean the data. Its allways a weak implementation to clean the data to get rid of the malicous parts becaus their exists much ways to hide malicous code. Its very difficult to write filters an regular expressions to find all of them. And you have to keep your blacklist allways uptodate, if there is a new way to masquerade malicous code. On the other hand a white list you only have to update if you are going to change your defined messages or your are changing some parts of your application.
 
 ## Serverside vulnerability & [CSRF](http://en.wikipedia.org/wiki/Cross-site_request_forgery)
 There is not only the problem that someone send compromised data via the Loogger to your serverside application. The most of the Appenders provided by Log4JS logs the data on the clientside. 
