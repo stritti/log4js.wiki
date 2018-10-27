@@ -17,3 +17,4 @@ There is a very active fork of current log4js framework modified for node.js usa
 * Tim Down's log4javascript: [http://log4javascript.sourceforge.net](http://log4javascript.sourceforge.net) which is very simmilar to this project.</li>
 * Blackbirdjs: [http://code.google.com/p/blackbirdjs/](http://code.google.com/p/blackbirdjs/)
 * https://github.com/kutuluk/loglevel-plugin-remote
+* https://github.com/jonnyreeves/js-logger
