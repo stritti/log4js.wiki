@@ -19,3 +19,4 @@ There is a very active fork of current log4js framework modified for node.js usa
 * https://github.com/kutuluk/loglevel-plugin-remote
 * https://github.com/jonnyreeves/js-logger
 * https://github.com/winstonjs/winston
+* https://github.com/pinojs/pino
